@@ -1,0 +1,8 @@
+chromadb
+PyPDF2
+openai
+sentence_transformers
+numpy
+pandas
+python-dotenv
+langchain-openai
