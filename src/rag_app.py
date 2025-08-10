@@ -56,7 +56,7 @@ class RAGApplication:
                         logger.warning(f"Error while reading page {page_num}")
                 return text
         except:
-            logger.error("error while reading file")
+            logger.error("error while reading this file")
             return ""
         
     def chunk_text(self,text:str,chunk_size:int = 1056,overlap:int=200) -> List[str]:
